@@ -1,0 +1,68 @@
+{
+    "key": "ChoiceSet",
+    "choices": [
+        {
+            "label": "Earthbreaker",
+            "value": {
+                "name": "The Inferno Earthbreaker",
+                "bulk": "2",
+                "trait-a": "razing",
+                "trait-b": "shove",
+                "trait-c": "two-hand-d10",
+                "trait-d": "versatile-p",
+                "damage-die": "10"
+            }
+        },
+        {
+            "label": "Light Hammer",
+            "value": {
+                "name": "The Inferno Light Hammer",
+                "trait-a": "agile",
+                "trait-b": "thrown-20",
+                "damage-die": "6"
+            }
+        },
+        {
+            "label": "Long Hammer",
+            "value": {
+                "name": "The Inferno Long Hammer",
+                "bulk": "2",
+                "trait-a": "brace",
+                "trait-b": "dwarf",
+                "trait-c": "reach",
+                "trait-d": "trip",
+                "trait-e": "versatile-p",
+                "damage-die": "8"
+            }
+        },
+        {
+            "label": "Maul",
+            "value": {
+                "name": "The Inferno Maul",
+                "bulk": "2",
+                "trait-a": "shove",
+                "damage-die": "12"
+            }
+        },
+        {
+            "label": "Warhammer",
+            "value": {
+                "name": "The Inferno Warhammer",
+                "bulk": "1",
+                "trait-a": "shove",
+                "damage-die": "8"
+            }
+        },
+        {
+            "label": "Smith",
+            "value": {
+                "name": "The Inferno Rounding Hammer",
+                "bulk": "0",
+                "damage-die": "6",
+                "skill": "crafting"
+            }
+        }
+    ],
+    "prompt": "Change Inferno Into...",
+    "flag": "inferno-weapon-type"
+}

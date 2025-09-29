@@ -1,0 +1,41 @@
+{
+    "choices": [
+        {
+            "label": "PF2E.WeaponPropertyRune.crushing.Name",
+            "value": {
+                "name": "crushing",
+                "id": "Compendium.pf2e.equipment-srd.Item.JY8X4RSfg6xIqAC9"
+            }
+        },
+        {
+            "label": "PF2E.WeaponPropertyRune.earthbinding.Name",
+            "value": {
+                "name": "earthbinding",
+                "id": "Compendium.pf2e.equipment-srd.Item.OClYfRHzoynib6wX"
+            }
+        },
+        {
+            "label": "PF2E.WeaponPropertyRune.hooked.Name",
+            "value": {
+                "name": "hooked",
+                "id": "Compendium.pf2e.equipment-srd.Item.S9eytXwDMdwdSh2z"
+            }
+        },
+        {
+            "label": "PF2E.WeaponPropertyRune.returning.Name",
+            "value": {
+                "name": "returning",
+                "id": "Compendium.pf2e.equipment-srd.Item.qlunQzfnzPQpMG6U"
+            }
+        },
+        {
+            "label": "PF2E.WeaponPropertyRune.disrupting.Name",
+            "value": {
+                "name": "disrupting",
+                "id": "Compendium.pf2e.equipment-srd.Item.LwQb7ryTC8FlOXgX"
+            }
+        }
+    ],
+    "flag": "rune-inferno-property",
+    "key": "ChoiceSet"
+}

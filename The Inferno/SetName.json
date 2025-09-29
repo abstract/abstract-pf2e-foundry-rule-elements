@@ -1,0 +1,10 @@
+{
+    "itemType": "weapon",
+    "key": "ItemAlteration",
+    "predicate": [
+        "item:slug:the-inferno-hammer"
+    ],
+    "mode": "override",
+    "property": "name",
+    "value": "{item|flags.pf2e.rulesSelections.inferno-weapon-type.name}"
+}

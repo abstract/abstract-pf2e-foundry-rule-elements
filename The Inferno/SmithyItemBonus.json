@@ -1,0 +1,7 @@
+{
+  "key": "FlatModifier",
+  "selector": "{item|flags.pf2e.rulesSelections.inferno-weapon-type.skill}",
+  "value": 2,
+  "type": "item",
+  "hideIfDisabled": true
+}

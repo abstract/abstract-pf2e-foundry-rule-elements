@@ -1,0 +1,13 @@
+{
+    "key": "DamageAlteration",
+    "mode": "override",
+    "predicate": [
+        "item:slug:the-inferno-hammer",
+        "dice:slug:base"
+    ],
+    "property": "dice-faces",
+    "selectors": [
+        "warhammer-base-damage"
+    ],
+    "value": "{item|flags.pf2e.rulesSelections.inferno-weapon-type.damage-die}"
+}
